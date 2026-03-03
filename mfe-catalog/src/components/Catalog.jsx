@@ -13,6 +13,7 @@ const PRODUCTS = [
 
 function ProductCard({ product }) {
   const handleAddToCart = () => {
+    console.log('[EventBus] cart:add', { id: product.id, name: product.name, price: product.price });
     eventBus.emit('cart:add', { id: product.id, name: product.name, price: product.price });
   };
 
