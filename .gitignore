@@ -1,0 +1,33 @@
+# Fichier réservé Windows
+nul
+
+# Dépendances
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+build/
+**/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Variables d'environnement
+.env
+.env.local
+.env.*.local
+
+# Cache
+.cache/
+**/.cache/
+.parcel-cache/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
